@@ -7,7 +7,7 @@
 
 local Config = {
     -- ใส่ลิงก์ raw ของสคริปต์ (เช่น GitHub raw / Pastebin raw)
-    Url = "https://raw.githubusercontent.com/USER/REPO/main/2K_ScriptDumper_v2.lua",
+    Url = "https://raw.githubusercontent.com/USER/-/main/2K_ScriptDumper_v2.lua",
 
     -- ชื่อไฟล์ในโฟลเดอร์ workspace ของ executor
     LocalFile = "2K_ScriptDumper_v2.lua",
